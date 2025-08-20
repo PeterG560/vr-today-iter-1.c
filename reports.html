@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reports</title>
+  <style>
+    :root { --frame-max-width: 900px; }
+    html, body { height:100%; margin:0; background:#1a1a1a; font-family: Calibri, Arial, sans-serif; }
+    .stage { min-height:100%; display:flex; align-items:center; justify-content:center; padding:16px; box-sizing:border-box; }
+    .frame { width:min(95vw, var(--frame-max-width)); aspect-ratio:20/9; background:#fff; border:1px solid #000; border-radius:8px; overflow:hidden; display:flex; }
+    .grid  { width:100%; height:100%; display:grid; grid-template-columns:1.5fr 0.5fr repeat(15,1fr); grid-template-rows:repeat(12,1fr); position:relative; }
+    .cell  { box-sizing:border-box; display:flex; align-items:center; justify-content:center; font-weight:bold; color:#000; line-height:1; text-align:center; overflow:hidden; font-size:11pt; }
+    .content { line-height:1; text-align:center; }
+    .v-rl-rtl { writing-mode:vertical-rl; text-orientation:mixed; transform:rotate(180deg); height:100%; display:flex; align-items:center; justify-content:center; }
+    .owners-wrap { height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; }
+    .logo-wrap  { width:100%; height:100%; display:flex; align-items:center; justify-content:center; padding:4%; }
+    .gmark      { width:100%; height:100%; display:block; }
+    /* Overlay sits above fills (z:1) but below text (z:3) */
+    .grid-overlay { position:absolute; inset:0; z-index:1; width:100%; height:100%; pointer-events:none; }
+    /* Button styling for bottom menu groups */
+    .btn { display:flex; align-items:center; justify-content:center; width:92%; height:72%; border:2px solid #333; border-radius:10px; background:#e6e6e6; box-shadow: inset 0 1px 0 rgba(255,255,255,.6); font-size:12pt; }
+    .btn span { font-weight:700; }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="frame">
+      <div class="grid">
+        <!-- Logo -->
+        <div class="cell" style="background:#ffffff; grid-column:1/2; grid-row:1/3;">
+          
+<div class="content logo-wrap" style="z-index:3; background:#ffffff;">
+  <img src="assets/Gavaroso_icon_balanced.png" alt="Gavaroso Icon" style="max-width:90%; max-height:90%; object-fit:contain;" />
+</div>
+
+        </div>
+
+        <!-- VacantRooms.com -->
+        <div class="cell" style="background:#92d050; grid-column:1/2; grid-row:3/11; font-size:16pt;">
+          <div class="content v-rl-rtl" style="z-index:3;">VacantRooms.com</div>
+        </div>
+
+        <!-- Owners Edition -->
+        <div class="cell" style="background:#92d050; grid-column:1/2; grid-row:11/13; font-size:14pt;">
+          <div class="content owners-wrap" style="z-index:3;"><div>Owners</div><div>Edition</div></div>
+        </div>
+
+        <!-- Header row B1..Q1 -->
+        <div class="cell" style="background:#d9d9d9; grid-column:2/3; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">S</div></div>
+        <div class="cell" style="background:#d9d9d9; grid-column:3/4; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">DD</div></div>
+        <div class="cell" style="background:#d9d9d9; grid-column:4/5; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">MM</div></div>
+        <div class="cell" style="background:#d9d9d9; grid-column:5/6; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">YY</div></div>
+        <div class="cell" style="background:#d9d9d9; grid-column:6/7; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">1</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:7/8; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">2</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:8/9; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">3</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:9/10; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">4</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:10/11; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">5</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:11/12; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">6</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:12/13; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">7</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:13/14; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">8</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:14/15; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">9</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:15/16; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">10</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:16/17; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">11</div></div>
+<div class="cell" style="background:#d9d9d9; grid-column:17/18; grid-row:1/2; font-size:16pt;"><div class="content" style="z-index:3;">12</div></div>
+
+        <!-- Bottom menu buttons -->
+        <div class="cell" style="background:#d9d9d9; grid-column:2/6; grid-row:12/13;">
+          <div class="content btn"><a href="help-today.html" style="text-decoration:none;color:inherit;"><span>HELP</span></a></div>
+        </div>
+        <div class="cell" style="background:#d9d9d9; grid-column:6/9; grid-row:12/13;">
+          <div class="content btn"><a href="today.html" style="text-decoration:none;color:inherit;"><span>TODAY</span></a></div>
+        </div>
+        <div class="cell" style="background:#d9d9d9; grid-column:9/12; grid-row:12/13;">
+          <div class="content btn"><span>REPORTS</span></div>
+        </div>
+        <div class="cell" style="background:#d9d9d9; grid-column:12/15; grid-row:12/13;">
+          <div class="content btn"></div>
+        </div>
+        <div class="cell" style="background:#d9d9d9; grid-column:15/18; grid-row:12/13;">
+          <div class="content btn"></div>
+        </div>
+
+        <!-- Overlay (vertical lines suppressed across menu row) -->
+        <svg class="grid-overlay" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <style>
+            .vline, .hline, .grect { stroke:#000; vector-effect:non-scaling-stroke; }
+            .vline { stroke-width:2px; }
+            .hline { stroke-width:1.5px; }
+            .grect { stroke-width:2px; }
+          </style>
+          <line x1="0.0%" y1="0%" x2="0.0%" y2="100%" class="vline" shape-rendering="crispEdges" />
+          <line x1="8.823529411764707%" y1="0%" x2="8.823529411764707%" y2="100%" class="vline" shape-rendering="crispEdges" />
+          <line x1="11.76470588235294%" y1="0%" x2="11.76470588235294%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="17.647058823529413%" y1="0%" x2="17.647058823529413%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="23.52941176470588%" y1="0%" x2="23.52941176470588%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="29.411764705882355%" y1="0%" x2="29.411764705882355%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="35.294117647058826%" y1="0%" x2="35.294117647058826%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="41.17647058823529%" y1="0%" x2="41.17647058823529%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="47.05882352941176%" y1="0%" x2="47.05882352941176%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="52.94117647058824%" y1="0%" x2="52.94117647058824%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="58.82352941176471%" y1="0%" x2="58.82352941176471%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="64.70588235294117%" y1="0%" x2="64.70588235294117%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="70.58823529411765%" y1="0%" x2="70.58823529411765%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="76.47058823529412%" y1="0%" x2="76.47058823529412%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="82.35294117647058%" y1="0%" x2="82.35294117647058%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="88.23529411764706%" y1="0%" x2="88.23529411764706%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="94.11764705882352%" y1="0%" x2="94.11764705882352%" y2="91.66666666666666%" class="vline" shape-rendering="crispEdges" />
+          <line x1="100.0%" y1="0%" x2="100.0%" y2="100%" class="vline" shape-rendering="crispEdges" />
+          <line x1="8.823529411764707%" y1="8.333333333333332%" x2="100%" y2="8.333333333333332%" class="hline" shape-rendering="crispEdges" />
+          <line x1="0%" y1="16.666666666666664%" x2="100%" y2="16.666666666666664%" class="hline" shape-rendering="crispEdges" />
+          <line x1="8.823529411764707%" y1="25.0%" x2="100%" y2="25.0%" class="hline" shape-rendering="crispEdges" />
+          <line x1="8.823529411764707%" y1="33.33333333333333%" x2="100%" y2="33.33333333333333%" class="hline" shape-rendering="crispEdges" />
+          <line x1="8.823529411764707%" y1="41.66666666666667%" x2="100%" y2="41.66666666666667%" class="hline" shape-rendering="crispEdges" />
+          <line x1="8.823529411764707%" y1="50.0%" x2="100%" y2="50.0%" class="hline" shape-rendering="crispEdges" />
+          <line x1="8.823529411764707%" y1="58.333333333333336%" x2="100%" y2="58.333333333333336%" class="hline" shape-rendering="crispEdges" />
+          <line x1="8.823529411764707%" y1="66.66666666666666%" x2="100%" y2="66.66666666666666%" class="hline" shape-rendering="crispEdges" />
+          <line x1="8.823529411764707%" y1="75.0%" x2="100%" y2="75.0%" class="hline" shape-rendering="crispEdges" />
+          <line x1="0%" y1="83.33333333333334%" x2="100%" y2="83.33333333333334%" class="hline" shape-rendering="crispEdges" />
+          <line x1="8.823529411764707%" y1="91.66666666666666%" x2="100%" y2="91.66666666666666%" class="hline" shape-rendering="crispEdges" /></svg>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
